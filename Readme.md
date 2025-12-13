@@ -13,8 +13,8 @@ Follow the steps:
  9) Everything will be inside "src" -> Create "app.js", "constants.js", "index.js" 
     To create files with command at once use: touch app.js constants.js index.js
  10) Edit type: "common.js" or "module.js"
- 11) npm i nodemon: It keeps an watch and helps to restart the server on its own. 
-     It has 2 dependency: Dependency and devDependency (This is used in development only not in production)
+ 11) "npm i nodemon": It keeps an watch and helps to restart the server on its own. 
+     "It has 2 dependency: Dependency and devDependency (This is used in development only not in production)
      Main Dependency: npm i nodemon
      Dev dependency: npm install --save-dev nodemon / npm i -D nodemon
  12) Go to package.json and edit 
@@ -27,3 +27,6 @@ Follow the steps:
 13)  git push once again all the folders.
 14)  Write "ls" to check all files (ls src / ls / ls public/temp)
 15)  Create cd src [mkdir controllers, db, models, middlewares, routes, utils]
+16)  Its optional: "npm i -D prettier": this will display the text uniformily when we work in larege team or  groups. 
+When we install prettier then we have to make some seperate files: ".prettierrc" and then add come content which you wish.
+17)  Lastly add ".prettierignore" [The files where we do not want to implement prettier effects]     
